@@ -1,0 +1,18 @@
+QPushButton#okButton {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 24px;
+    font-family: "ProximaNova_Regular";
+}
+
+QPushButton#cancelButton {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 8px;
+    font-family: "Times New Roman";
+}
