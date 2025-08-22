@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/">
+    <file>styles/style.qss</file>
+    <file>fonts/ProximaNova_Regular.ttf</file>
+    <file>icons/logo.svg</file>
+  </qresource>
+</RCC>

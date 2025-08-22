@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/">
-    <file>assets/styles/style.qss</file>
-    <file>assets/fonts/ProximaNova_Regular.ttf</file>
-  </qresource>
-</RCC>
